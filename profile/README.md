@@ -16,6 +16,8 @@ Browse through our open positions below.
 
 <!-- jobs start -->
 
+* [Technical Product Owner (w/m/d) – Software & Full Stack Applications](https://careers.smartclip.tv/jobs/8723639-technical-product-owner-w-m-d-software-full-stack-applications)
+
 * [Software Engineer (f/m/d) – Data Platforms](https://careers.smartclip.tv/jobs/7978992-software-engineer-f-m-d-data-platforms)
 
 * [Site Reliability Engineer (w/m/d) – Observability & Internal Tools](https://careers.smartclip.tv/jobs/7728927-site-reliability-engineer-w-m-d-observability-internal-tools)
