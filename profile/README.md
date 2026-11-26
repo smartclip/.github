@@ -22,7 +22,7 @@ Browse through our open positions below.
 
 * [Site Reliability Engineer (w/m/d) – Observability & Internal Tools](https://careers.smartclip.tv/jobs/7728927-site-reliability-engineer-w-m-d-observability-internal-tools)
 
-* [DevOps Engineer (w/m/d) - Google Cloud Platform](https://careers.smartclip.tv/jobs/7466217-devops-engineer-w-m-d-google-cloud-platform)
+* [DevOps Engineer (w/m/d) - Cloud & Platform Engineering](https://careers.smartclip.tv/jobs/7466217-devops-engineer-w-m-d-cloud-platform-engineering)
 
 * [Senior Full Stack Software Engineer (w/m/d) – React, Node.js, TypeScript + AI](https://careers.smartclip.tv/jobs/7130731-senior-full-stack-software-engineer-w-m-d-react-node-js-typescript-ai)
 
