@@ -16,6 +16,8 @@ Browse through our open positions below.
 
 <!-- jobs start -->
 
+* [AI-First Frontend Engineer (w/m/d)](https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d)
+
 * [Technical Product Owner (w/m/d) – Software & Full Stack Applications](https://careers.smartclip.tv/jobs/8723639-technical-product-owner-w-m-d-software-full-stack-applications)
 
 * [Software Engineer (f/m/d) – Data Platforms](https://careers.smartclip.tv/jobs/7978992-software-engineer-f-m-d-data-platforms)
